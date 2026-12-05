@@ -53,4 +53,4 @@ for pattern, wikidata_id in zip(patterns, id_list):
 
 name_df = pd.DataFrame(rows, columns=["source_ID", "target_ID", "relik_cie_weight"])
 
-name_df.to_csv('relik_cie_napoleon_weights.csv', index=False)
+name_df.to_csv('relik_napoleon_cie_weights.csv', index=False)
