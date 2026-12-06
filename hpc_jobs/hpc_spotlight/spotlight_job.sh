@@ -18,6 +18,9 @@ cd ~/hpc_spotlight/
 
 module load Java/11.0.20
 module load Anaconda3/2024.02-1
+eval "$(conda shell.bash hook)"
+conda activate BP
+export PATH=~/.conda/envs/BP/bin:$PATH
 export LD_LIBRARY_PATH=/opt/itu/easybuild/software/Anaconda3/2024.02-1/lib:$LD_LIBRARY_PATH
 
 java -Dfile.encoding=UTF-8 -Xmx20G -jar ~/spotlight-jar/dbpedia-spotlight.jar \
