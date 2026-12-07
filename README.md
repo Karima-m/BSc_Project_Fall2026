@@ -2,6 +2,11 @@
 
 ## Model Versions
 
+### Spotlight 
+- **Spotlight:** `dbpedia-spotlight.jar` version 1.1 (Generated 2021-03-07)
+- **Model:** English (`en`), built 2022-07-16 (model format 1.0)
+
+
 ### spaCY
 **LG**
 
